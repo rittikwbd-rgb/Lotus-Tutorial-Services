@@ -1,0 +1,6 @@
+{
+  "name": "Lotus Tutorial Services — Maths & Academic Tuition in Kingsbury, London",
+  "description": "Independent private tutoring in Kingsbury, London NW9 specialising in Mathematics tuition, Year 6 SATs preparation, English, and Science. Personalised learning that builds academic confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
